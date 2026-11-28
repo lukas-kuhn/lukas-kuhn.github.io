@@ -1,0 +1,51 @@
+<svg class="fig" viewBox="0 0 330 190" role="img" aria-labelledby="entropy-fig-title">
+  <title id="entropy-fig-title">A language model samples several answers; their entropy is calibrated into a confidence, which becomes a reinforcement-learning reward.</title>
+  <rect class="ink bg" x="6" y="68" width="46" height="44" rx="8"/>
+  <text class="fig-sc" x="29.0" y="94.5" text-anchor="middle">LLM</text>
+  <g class="ink" marker-end="url(#entropy-arrow)">
+    <path d="M54 90 C 70 90, 72 40, 86 40"/>
+    <path d="M54 90 C 70 90, 72 70, 86 70"/>
+    <path d="M54 90 C 70 90, 72 100, 86 100"/>
+    <path d="M54 90 C 70 90, 72 130, 86 130"/>
+  </g>
+  <rect class="ink bg" x="90" y="29" width="22" height="22" rx="4"/>
+  <text class="fig-label" x="101.0" y="44.5" text-anchor="middle">A</text>
+  <rect class="ink bg" x="90" y="59" width="22" height="22" rx="4"/>
+  <text class="fig-label" x="101.0" y="74.5" text-anchor="middle">A</text>
+  <rect class="ink bg" x="90" y="89" width="22" height="22" rx="4"/>
+  <text class="fig-label" x="101.0" y="104.5" text-anchor="middle">B</text>
+  <rect class="ink bg" x="90" y="119" width="22" height="22" rx="4"/>
+  <text class="fig-label" x="101.0" y="134.5" text-anchor="middle">A</text>
+  <g class="ink" marker-end="url(#entropy-arrow)">
+    <path d="M118 85 H134"/>
+  </g>
+  <g class="ink">
+    <path class="thin-solid" d="M138 140 H190"/>
+    <rect class="bg" x="144" y="80" width="16" height="60" style="fill:url(#entropy-hatch)"/>
+    <rect class="bg" x="168" y="120" width="16" height="20" style="fill:url(#entropy-hatch)"/>
+  </g>
+  <text class="fig-label" x="152" y="156" text-anchor="middle">A</text>
+  <text class="fig-label" x="176" y="156" text-anchor="middle">B</text>
+  <text class="fig-math sm" x="164" y="66" text-anchor="middle">H</text>
+  <g class="ink" marker-end="url(#entropy-arrow)">
+    <path d="M192 100 H204"/>
+  </g>
+  <g class="ink">
+    <path class="thin-solid" d="M210 36 V140 H316"/>
+  </g>
+  <path class="ink" d="M210.0 139.6 L212.0 139.5 L214.0 139.4 L216.0 139.3 L218.0 139.1 L220.0 138.9 L222.0 138.6 L224.0 138.3 L226.0 137.9 L228.0 137.3 L230.0 136.7 L232.0 135.9 L234.0 134.9 L236.0 133.8 L238.0 132.3 L240.0 130.6 L242.0 128.6 L244.0 126.1 L246.0 123.3 L248.0 120.0 L250.0 116.2 L252.0 112.0 L254.0 107.4 L256.0 102.5 L258.0 97.3 L260.0 92.0 L262.0 86.7 L264.0 81.5 L266.0 76.6 L268.0 72.0 L270.0 67.8 L272.0 64.0 L274.0 60.7 L276.0 57.9 L278.0 55.4 L280.0 53.4 L282.0 51.7 L284.0 50.2 L286.0 49.1 L288.0 48.1 L290.0 47.3 L292.0 46.7 L294.0 46.1 L296.0 45.7 L298.0 45.4 L300.0 45.1 L302.0 44.9 L304.0 44.7 L306.0 44.6 L308.0 44.5 L310.0 44.4"/>
+  <circle class="emb" cx="254" cy="107.43261140151844" r="4"/>
+  <text class="fig-math sm" x="300" y="52" text-anchor="middle">p</text>
+  <g class="ink dash" marker-end="url(#entropy-arrow)">
+    <path d="M262 150 C 262 186, 40 186, 30 116"/>
+  </g>
+  <text class="fig-sc sm" x="146" y="182" text-anchor="middle">reward</text>
+  <defs>
+    <marker id="entropy-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    </marker>
+    <pattern id="entropy-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1" opacity=".6"/>
+    </pattern>
+  </defs>
+</svg>

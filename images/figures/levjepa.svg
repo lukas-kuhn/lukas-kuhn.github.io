@@ -1,0 +1,128 @@
+<svg class="fig" viewBox="0 0 330 190" role="img" aria-labelledby="levjepa-fig-title">
+  <title id="levjepa-fig-title">Two clips cropped from a video pass through one shared encoder; their embeddings are pulled together inside an isotropic Gaussian.</title>
+  <g class="ink">
+    <rect class="bg" x="4" y="26" width="96" height="50"/>
+    <rect class="hole" x="9.0" y="29" width="5" height="4" rx="1"/>
+    <rect class="hole" x="9.0" y="69" width="5" height="4" rx="1"/>
+    <rect class="hole" x="20.6" y="29" width="5" height="4" rx="1"/>
+    <rect class="hole" x="20.6" y="69" width="5" height="4" rx="1"/>
+    <rect class="hole" x="32.2" y="29" width="5" height="4" rx="1"/>
+    <rect class="hole" x="32.2" y="69" width="5" height="4" rx="1"/>
+    <rect class="hole" x="43.8" y="29" width="5" height="4" rx="1"/>
+    <rect class="hole" x="43.8" y="69" width="5" height="4" rx="1"/>
+    <rect class="hole" x="55.4" y="29" width="5" height="4" rx="1"/>
+    <rect class="hole" x="55.4" y="69" width="5" height="4" rx="1"/>
+    <rect class="hole" x="67.0" y="29" width="5" height="4" rx="1"/>
+    <rect class="hole" x="67.0" y="69" width="5" height="4" rx="1"/>
+    <rect class="hole" x="78.6" y="29" width="5" height="4" rx="1"/>
+    <rect class="hole" x="78.6" y="69" width="5" height="4" rx="1"/>
+    <rect class="hole" x="90.2" y="29" width="5" height="4" rx="1"/>
+    <rect class="hole" x="90.2" y="69" width="5" height="4" rx="1"/>
+    <rect x="9" y="36" width="26" height="30"/>
+    <path d="M9 60 H35"/>
+    <circle class="solid" cx="16.0" cy="54" r="4"/>
+    <rect x="39" y="36" width="26" height="30"/>
+    <path d="M39 60 H65"/>
+    <circle class="ghost" cx="46.0" cy="54" r="4"/>
+    <circle class="solid" cx="52.0" cy="54" r="4"/>
+    <rect x="69" y="36" width="26" height="30"/>
+    <path d="M69 60 H95"/>
+    <circle class="ghost" cx="82.0" cy="54" r="4"/>
+    <circle class="solid" cx="88.0" cy="54" r="4"/>
+    <rect class="bg" x="4" y="112" width="96" height="50"/>
+    <rect class="hole" x="9.0" y="115" width="5" height="4" rx="1"/>
+    <rect class="hole" x="9.0" y="155" width="5" height="4" rx="1"/>
+    <rect class="hole" x="20.6" y="115" width="5" height="4" rx="1"/>
+    <rect class="hole" x="20.6" y="155" width="5" height="4" rx="1"/>
+    <rect class="hole" x="32.2" y="115" width="5" height="4" rx="1"/>
+    <rect class="hole" x="32.2" y="155" width="5" height="4" rx="1"/>
+    <rect class="hole" x="43.8" y="115" width="5" height="4" rx="1"/>
+    <rect class="hole" x="43.8" y="155" width="5" height="4" rx="1"/>
+    <rect class="hole" x="55.4" y="115" width="5" height="4" rx="1"/>
+    <rect class="hole" x="55.4" y="155" width="5" height="4" rx="1"/>
+    <rect class="hole" x="67.0" y="115" width="5" height="4" rx="1"/>
+    <rect class="hole" x="67.0" y="155" width="5" height="4" rx="1"/>
+    <rect class="hole" x="78.6" y="115" width="5" height="4" rx="1"/>
+    <rect class="hole" x="78.6" y="155" width="5" height="4" rx="1"/>
+    <rect class="hole" x="90.2" y="115" width="5" height="4" rx="1"/>
+    <rect class="hole" x="90.2" y="155" width="5" height="4" rx="1"/>
+    <rect x="9" y="122" width="26" height="30"/>
+    <path d="M9 146 H35"/>
+    <circle class="solid" cx="15.0" cy="138" r="6"/>
+    <rect x="39" y="122" width="26" height="30"/>
+    <path d="M39 146 H65"/>
+    <circle class="ghost" cx="45.0" cy="138" r="6"/>
+    <circle class="solid" cx="52.0" cy="138" r="6"/>
+    <rect x="69" y="122" width="26" height="30"/>
+    <path d="M69 146 H95"/>
+    <circle class="ghost" cx="82.0" cy="138" r="6"/>
+    <circle class="solid" cx="89.0" cy="138" r="6"/>
+  </g>
+  <g class="ink thin-solid" marker-end="url(#levjepa-arrow)">
+    <path d="M10 176 H96"/>
+  </g>
+  <text class="fig-label" x="104" y="180" text-anchor="start">t</text>
+  <g class="ink" marker-end="url(#levjepa-arrow)">
+    <path d="M102 51 C 116 51, 120 70, 130 76"/>
+    <path d="M102 137 C 116 137, 120 120, 130 114"/>
+  </g>
+  <polygon class="ink bg" points="134,54.0 180,72.0 180,118.0 134,136.0"/>
+  <text class="fig-math" x="157.0" y="102" text-anchor="middle">f<tspan class="fig-sub" dx="1" dy="4">θ</tspan></text>
+  <g class="ink thin dash">
+    <circle cx="258" cy="92" r="22"/>
+    <circle cx="258" cy="92" r="42"/>
+    <circle cx="258" cy="92" r="60"/>
+  </g>
+  <g class="cloud">
+    <circle cx="252.6" cy="102.7" r="2"/>
+    <circle cx="253.3" cy="85.4" r="2"/>
+    <circle cx="238.5" cy="87.5" r="2"/>
+    <circle cx="281.4" cy="100.9" r="2"/>
+    <circle cx="279.8" cy="97.2" r="2"/>
+    <circle cx="266.3" cy="95.9" r="2"/>
+    <circle cx="268.6" cy="102.5" r="2"/>
+    <circle cx="239.3" cy="82.2" r="2"/>
+    <circle cx="264.4" cy="91.0" r="2"/>
+    <circle cx="268.9" cy="78.5" r="2"/>
+    <circle cx="264.5" cy="100.3" r="2"/>
+    <circle cx="269.7" cy="117.1" r="2"/>
+    <circle cx="245.0" cy="76.5" r="2"/>
+    <circle cx="250.8" cy="89.8" r="2"/>
+    <circle cx="271.3" cy="97.2" r="2"/>
+    <circle cx="248.6" cy="71.9" r="2"/>
+    <circle cx="247.1" cy="117.6" r="2"/>
+    <circle cx="241.0" cy="97.1" r="2"/>
+    <circle cx="267.0" cy="60.7" r="2"/>
+    <circle cx="259.0" cy="119.4" r="2"/>
+    <circle cx="255.8" cy="74.8" r="2"/>
+    <circle cx="268.4" cy="90.7" r="2"/>
+    <circle cx="227.2" cy="109.4" r="2"/>
+    <circle cx="272.1" cy="111.9" r="2"/>
+    <circle cx="288.3" cy="99.6" r="2"/>
+    <circle cx="260.5" cy="64.7" r="2"/>
+    <circle cx="270.9" cy="79.2" r="2"/>
+    <circle cx="248.5" cy="65.4" r="2"/>
+    <circle cx="237.7" cy="80.8" r="2"/>
+    <circle cx="227.4" cy="97.0" r="2"/>
+    <circle cx="288.3" cy="104.1" r="2"/>
+    <circle cx="265.5" cy="76.5" r="2"/>
+    <circle cx="234.5" cy="112.5" r="2"/>
+    <circle cx="281.1" cy="95.3" r="2"/>
+  </g>
+  <g class="ink" marker-end="url(#levjepa-arrow)">
+    <path d="M182 86 C 212 80, 227 78, 244 82"/>
+    <path d="M182 106 C 212 110, 232 108, 260 101"/>
+  </g>
+  <path class="ink pull" d="M251 83 L 265 99"/>
+  <circle class="emb" cx="249" cy="81" r="5"/>
+  <circle class="emb" cx="267" cy="101" r="5"/>
+  <text class="fig-label" x="258" y="180" text-anchor="middle">𝒩(0, I)</text>
+  <defs>
+    <marker id="levjepa-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    </marker>
+    <pattern id="levjepa-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1" opacity=".6"/>
+    </pattern>
+  </defs>
+</svg>

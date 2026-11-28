@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Figure preview</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Alegreya+SC:wght@400;500&family=Courier+Prime&display=swap">
+  <link rel="stylesheet" href="../../stylesheet.css">
+  <style>
+    body { max-width: 1100px; }
+    .row { display: flex; gap: 2rem; align-items: flex-start; margin-top: 1rem; }
+    .panel { flex: 1; padding: 1.5rem; border: 1.5px solid currentColor; }
+    .panel.light { --text-color: #000; --background-color: #fff; background: #fff; color: #000; }
+    .panel.dark { --text-color: #e8e6df; --background-color: #171717; background: #171717; color: #e8e6df; }
+    .thumb { width: 10rem; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <h2>Figure preview</h2>
+  <div id="figs"></div>
+  <script>
+    const names = (new URLSearchParams(location.search).get("f") || "levjepa").split(",");
+    for (const n of names) {
+      fetch(n + ".svg").then(r => r.text()).then(svg => {
+        const sec = document.createElement("section");
+        sec.innerHTML = `<h3>${n}</h3><div class="row">
+          <div class="panel light">${svg}<div class="thumb">${svg}</div></div>
+          <div class="panel dark">${svg}<div class="thumb">${svg}</div></div></div>`;
+        document.getElementById("figs").append(sec);
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<svg class="fig" viewBox="0 0 330 190" role="img" aria-labelledby="levljepa-fig-title">
+  <title id="levljepa-fig-title">An image and a caption are encoded separately; each embedding predicts the other modality across a stop-gradient, and each modality is regularised towards its own Gaussian.</title>
+  <g class="ink">
+    <rect class="bg" x="6" y="20" width="76" height="56"/>
+    <path d="M6 64.8 L22.7 49.1 L37.9 59.2 L56.2 41.3 L82 61.4"/>
+    <circle cx="60.7" cy="35.7" r="6.2"/>
+  </g>
+  <g class="ink">
+    <rect class="bg" x="6" y="114" width="76" height="56" rx="3"/>
+  </g>
+  <g class="ink textline">
+    <path d="M14 128.0 H65.0"/>
+    <path d="M14 142.0 H53.0"/>
+    <path d="M14 156.0 H60.8"/>
+  </g>
+  <g class="ink" marker-end="url(#levljepa-arrow)">
+    <path d="M86 48 H104"/>
+    <path d="M86 142 H104"/>
+  </g>
+  <polygon class="ink bg" points="108,18.0 148,30.0 148,66.0 108,78.0"/>
+  <text class="fig-math sm" x="128.0" y="53" text-anchor="middle">f<tspan class="fig-sub" dx="1" dy="4">v</tspan></text>
+  <polygon class="ink bg" points="108,112.0 148,124.0 148,160.0 108,172.0"/>
+  <text class="fig-math sm" x="128.0" y="147" text-anchor="middle">f<tspan class="fig-sub" dx="1" dy="4">t</tspan></text>
+  <g class="ink thin dash">
+    <circle cx="200" cy="48" r="14"/>
+    <circle cx="200" cy="48" r="28"/>
+  </g>
+  <g class="cloud">
+    <circle cx="201.0" cy="61.8" r="2"/>
+    <circle cx="189.8" cy="58.9" r="2"/>
+    <circle cx="197.1" cy="45.1" r="2"/>
+    <circle cx="199.5" cy="56.0" r="2"/>
+    <circle cx="212.4" cy="47.7" r="2"/>
+    <circle cx="206.5" cy="37.3" r="2"/>
+    <circle cx="196.0" cy="43.2" r="2"/>
+    <circle cx="198.1" cy="44.5" r="2"/>
+    <circle cx="200.8" cy="33.3" r="2"/>
+    <circle cx="199.1" cy="50.6" r="2"/>
+    <circle cx="208.3" cy="38.7" r="2"/>
+    <circle cx="203.6" cy="44.6" r="2"/>
+    <circle cx="205.1" cy="53.8" r="2"/>
+    <circle cx="211.5" cy="45.5" r="2"/>
+    <circle cx="193.5" cy="41.3" r="2"/>
+    <circle cx="189.1" cy="47.5" r="2"/>
+  </g>
+  <g class="ink thin dash">
+    <circle cx="200" cy="142" r="14"/>
+    <circle cx="200" cy="142" r="28"/>
+  </g>
+  <g class="cloud">
+    <circle cx="212.1" cy="144.2" r="2"/>
+    <circle cx="214.9" cy="136.5" r="2"/>
+    <circle cx="204.4" cy="138.9" r="2"/>
+    <circle cx="191.9" cy="143.6" r="2"/>
+    <circle cx="186.2" cy="138.1" r="2"/>
+    <circle cx="207.7" cy="142.6" r="2"/>
+    <circle cx="200.6" cy="135.5" r="2"/>
+    <circle cx="201.8" cy="136.2" r="2"/>
+    <circle cx="195.8" cy="138.1" r="2"/>
+    <circle cx="201.9" cy="149.4" r="2"/>
+    <circle cx="183.9" cy="138.0" r="2"/>
+    <circle cx="207.3" cy="136.3" r="2"/>
+    <circle cx="195.7" cy="147.1" r="2"/>
+    <circle cx="202.5" cy="145.2" r="2"/>
+    <circle cx="195.3" cy="156.2" r="2"/>
+    <circle cx="216.6" cy="142.4" r="2"/>
+  </g>
+  <g class="ink" marker-end="url(#levljepa-arrow)">
+    <path d="M150 48 C 165 48, 175 44, 188 44"/>
+    <path d="M150 142 C 165 142, 175 146, 188 146"/>
+  </g>
+  <g class="ink pred" marker-end="url(#levljepa-arrow)">
+    <path d="M204 44 C 300 48, 300 142, 206 146"/>
+    <path d="M204 140 C 254 132, 254 58, 206 50"/>
+  </g>
+  <circle class="emb" cx="196" cy="44" r="5"/>
+  <circle class="emb" cx="196" cy="146" r="5"/>
+  <circle class="ink bg" cx="276" cy="95" r="11"/>
+  <text class="fig-label" x="276" y="101" text-anchor="middle">p</text>
+  <circle class="ink bg" cx="240" cy="95" r="11"/>
+  <text class="fig-label" x="240" y="101" text-anchor="middle">p</text>
+  <defs>
+    <marker id="levljepa-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    </marker>
+    <pattern id="levljepa-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1" opacity=".6"/>
+    </pattern>
+  </defs>
+</svg>

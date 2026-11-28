@@ -1,0 +1,90 @@
+<svg class="fig" viewBox="0 0 330 190" role="img" aria-labelledby="nova-fig-title">
+  <title id="nova-fig-title">Two augmented views of an image are encoded and predict the embedding of a frozen text encoder, inside an isotropic Gaussian.</title>
+  <g class="ink">
+    <rect class="bg" x="6" y="14" width="64" height="44"/>
+    <path d="M6 49.2 L20.1 36.9 L32.9 44.8 L48.2 30.7 L70 46.6"/>
+    <circle cx="52.1" cy="26.3" r="4.8"/>
+  </g>
+  <g class="ink">
+    <rect class="bg" x="6" y="70" width="64" height="44"/>
+    <path d="M6 105.2 L20.1 92.9 L32.9 100.8 L48.2 86.7 L70 102.6"/>
+    <circle cx="38.0" cy="85.4" r="8.0"/>
+  </g>
+  <g class="ink">
+    <rect class="bg" x="6" y="134" width="64" height="40" rx="3"/>
+  </g>
+  <g class="ink textline">
+    <path d="M14 144.0 H54.8"/>
+    <path d="M14 154.0 H45.2"/>
+    <path d="M14 164.0 H51.4"/>
+  </g>
+  <g class="ink" marker-end="url(#nova-arrow)">
+    <path d="M74 36 C 86 36, 90 50, 98 54"/>
+    <path d="M74 92 C 86 92, 90 78, 98 74"/>
+    <path d="M74 154 H98"/>
+  </g>
+  <polygon class="ink bg" points="102,29.0 144,44.0 144,84.0 102,99.0"/>
+  <text class="fig-math" x="123.0" y="71" text-anchor="middle">f<tspan class="fig-sub" dx="1" dy="4">θ</tspan></text>
+  <polygon class="ink bg" points="102,134.0 144,141.0 144,167.0 102,174.0"/>
+  <polygon class="ink" points="102,134.0 144,141.0 144,167.0 102,174.0" style="fill:url(#nova-hatch)"/>
+  <text class="fig-math sm" x="123.0" y="159" text-anchor="middle">g</text>
+  <g class="ink thin dash">
+    <circle cx="250" cy="98" r="22"/>
+    <circle cx="250" cy="98" r="40"/>
+    <circle cx="250" cy="98" r="56"/>
+  </g>
+  <g class="cloud">
+    <circle cx="224.3" cy="105.9" r="2"/>
+    <circle cx="270.9" cy="87.2" r="2"/>
+    <circle cx="222.1" cy="96.6" r="2"/>
+    <circle cx="260.0" cy="121.1" r="2"/>
+    <circle cx="264.8" cy="108.0" r="2"/>
+    <circle cx="247.9" cy="92.2" r="2"/>
+    <circle cx="233.5" cy="74.1" r="2"/>
+    <circle cx="252.0" cy="101.1" r="2"/>
+    <circle cx="242.8" cy="96.7" r="2"/>
+    <circle cx="255.7" cy="112.5" r="2"/>
+    <circle cx="273.0" cy="102.4" r="2"/>
+    <circle cx="220.2" cy="94.4" r="2"/>
+    <circle cx="219.1" cy="98.0" r="2"/>
+    <circle cx="233.7" cy="102.5" r="2"/>
+    <circle cx="267.7" cy="70.2" r="2"/>
+    <circle cx="244.0" cy="111.9" r="2"/>
+    <circle cx="248.1" cy="105.8" r="2"/>
+    <circle cx="252.2" cy="76.9" r="2"/>
+    <circle cx="261.8" cy="80.9" r="2"/>
+    <circle cx="264.4" cy="98.0" r="2"/>
+    <circle cx="270.0" cy="85.4" r="2"/>
+    <circle cx="271.0" cy="95.4" r="2"/>
+    <circle cx="276.5" cy="111.1" r="2"/>
+    <circle cx="253.0" cy="81.6" r="2"/>
+    <circle cx="266.1" cy="107.8" r="2"/>
+    <circle cx="261.6" cy="108.7" r="2"/>
+    <circle cx="255.9" cy="102.4" r="2"/>
+    <circle cx="253.8" cy="85.4" r="2"/>
+    <circle cx="228.7" cy="89.7" r="2"/>
+    <circle cx="262.4" cy="129.7" r="2"/>
+    <circle cx="270.5" cy="120.1" r="2"/>
+    <circle cx="266.3" cy="112.7" r="2"/>
+    <circle cx="253.9" cy="114.2" r="2"/>
+    <circle cx="255.1" cy="118.4" r="2"/>
+  </g>
+  <g class="ink" marker-end="url(#nova-arrow)">
+    <path d="M148 58 C 190 50, 214 72, 232 82"/>
+    <path d="M148 70 C 190 70, 214 104, 238 112"/>
+    <path d="M148 154 C 200 154, 240 130, 258 106"/>
+  </g>
+  <path class="ink pull" d="M240 86 L 255 98 M245 110 L 256 103"/>
+  <circle class="emb" cx="237" cy="84" r="5"/>
+  <circle class="emb" cx="242" cy="113" r="5"/>
+  <circle class="emb hollow" cx="261" cy="100" r="6"/>
+  <text class="fig-label" x="250" y="182" text-anchor="middle">𝒩(0, I)</text>
+  <defs>
+    <marker id="nova-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    </marker>
+    <pattern id="nova-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1" opacity=".6"/>
+    </pattern>
+  </defs>
+</svg>

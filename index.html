@@ -6,282 +6,774 @@
   <title>Lukas Kuhn</title>
   <meta name="author" content="Lukas Kuhn">
   <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/computer-modern/cmu-serif.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600&display=swap">
+  <script>
+    try { const t = localStorage.getItem("site-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Alegreya+SC:wght@400;500&family=Courier+Prime&display=swap">
   <link rel="stylesheet" href="stylesheet.css">
 </head>
 <body>
-<div class="page">
 
-  <!-- Bio -->
-  <section class="bio">
-    <div class="bio-text">
-      <h1>Lukas Kuhn</h1>
-      <p>
-        I'm a research scientist at the <a href="https://mlo-lab.github.io/">MLO Lab</a> led by
-        Prof. Dr. Florian Buettner in Frankfurt working on world models.
-      </p>
-      <p class="links">
-        
-        <a href="https://scholar.google.com/citations?user=-Y-DZ1AAAAAJ&hl=en">scholar</a> &nbsp;/&nbsp;
-        <a href="https://github.com/lukas-kuhn/">github</a> &nbsp;/&nbsp;
-        <a href="mailto:lukas.kuhn@dkfz-heidelberg.de">email</a> 
-      </p>
+  <nav class="site-nav" aria-label="Primary">
+    <div class="site-nav-links">
+      <span class="site-nav-item" aria-current="page">Lukas Kuhn</span>
+      <a class="site-nav-item" href="https://scholar.google.com/citations?user=-Y-DZ1AAAAAJ&hl=en">Scholar</a>
+      <a class="site-nav-item" href="https://github.com/lukas-kuhn/">GitHub</a>
+      <a class="site-nav-item" href="mailto:lukas.kuhn@dkfz-heidelberg.de">Email</a>
     </div>
-    <div class="bio-photo">
-      <a href="images/me.jpg">
-        <img src="images/me.jpg" alt="profile photo">
-      </a>
-    </div>
-  </section>
+    <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <svg data-icon="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg data-icon="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </nav>
 
-  <hr>
+  <main>
+    <h1 class="sr-only">Lukas Kuhn</h1>
 
-  <!-- Research intro -->
-  <div class="section-intro">
-    <h2>Research</h2>
-    <p>
-      I believe temporal prediction is a powerful learning signal for building rich, general-purpose representations of the world, and that JEPAs are a promising framework for learning such representations efficiently and at scale. My research focuses on developing novel JEPA architectures and training objectives, investigating their properties and capabilities, and applying them to a range of domains including vision, language, and robotics.
-      Some papers are <span class="highlight">highlighted</span>.
-    </p>
-  </div>
+    <section aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+      <div class="about">
+        <div class="about-text">
+          <p>
+            I'm a research scientist at the <a href="https://mlo-lab.github.io/">MLO Lab</a> led by
+            Prof. Dr. Florian Buettner in Frankfurt, working on world models.
+          </p>
+          <p>
+            I believe temporal prediction is a powerful learning signal for building rich, general-purpose
+            representations of the world, and that JEPAs are a promising framework for learning such
+            representations efficiently and at scale. My research focuses on developing novel JEPA
+            architectures and training objectives, investigating their properties and capabilities, and
+            applying them to a range of domains including vision, language, and robotics.
+          </p>
+        </div>
+        <div class="about-photo">
+          <a href="images/me.jpg"><img src="images/me.jpg" alt="Photo of Lukas Kuhn"></a>
+        </div>
+      </div>
+    </section>
 
-  <!-- Papers -->
-  <div class="papers">
+    <section aria-labelledby="research-heading">
+      <h2 id="research-heading">Research</h2>
 
-    <!-- ── World models ── -->
-    <div class="paper-section-label">World Models / JEPAs</div>
+      <h3>World Models &amp; JEPAs</h3>
+      <ul class="paper-list">
+      <li class="paper">
+        <div class="paper-thumb">
+          <svg class="fig" viewBox="0 0 330 190" role="img" aria-labelledby="levjepa-fig-title">
+            <title id="levjepa-fig-title">Two clips cropped from a video pass through one shared encoder; their embeddings are pulled together inside an isotropic Gaussian.</title>
+            <g class="ink">
+              <rect class="bg" x="4" y="26" width="96" height="50"/>
+              <rect class="hole" x="9.0" y="29" width="5" height="4" rx="1"/>
+              <rect class="hole" x="9.0" y="69" width="5" height="4" rx="1"/>
+              <rect class="hole" x="20.6" y="29" width="5" height="4" rx="1"/>
+              <rect class="hole" x="20.6" y="69" width="5" height="4" rx="1"/>
+              <rect class="hole" x="32.2" y="29" width="5" height="4" rx="1"/>
+              <rect class="hole" x="32.2" y="69" width="5" height="4" rx="1"/>
+              <rect class="hole" x="43.8" y="29" width="5" height="4" rx="1"/>
+              <rect class="hole" x="43.8" y="69" width="5" height="4" rx="1"/>
+              <rect class="hole" x="55.4" y="29" width="5" height="4" rx="1"/>
+              <rect class="hole" x="55.4" y="69" width="5" height="4" rx="1"/>
+              <rect class="hole" x="67.0" y="29" width="5" height="4" rx="1"/>
+              <rect class="hole" x="67.0" y="69" width="5" height="4" rx="1"/>
+              <rect class="hole" x="78.6" y="29" width="5" height="4" rx="1"/>
+              <rect class="hole" x="78.6" y="69" width="5" height="4" rx="1"/>
+              <rect class="hole" x="90.2" y="29" width="5" height="4" rx="1"/>
+              <rect class="hole" x="90.2" y="69" width="5" height="4" rx="1"/>
+              <rect x="9" y="36" width="26" height="30"/>
+              <path d="M9 60 H35"/>
+              <circle class="solid" cx="16.0" cy="54" r="4"/>
+              <rect x="39" y="36" width="26" height="30"/>
+              <path d="M39 60 H65"/>
+              <circle class="ghost" cx="46.0" cy="54" r="4"/>
+              <circle class="solid" cx="52.0" cy="54" r="4"/>
+              <rect x="69" y="36" width="26" height="30"/>
+              <path d="M69 60 H95"/>
+              <circle class="ghost" cx="82.0" cy="54" r="4"/>
+              <circle class="solid" cx="88.0" cy="54" r="4"/>
+              <rect class="bg" x="4" y="112" width="96" height="50"/>
+              <rect class="hole" x="9.0" y="115" width="5" height="4" rx="1"/>
+              <rect class="hole" x="9.0" y="155" width="5" height="4" rx="1"/>
+              <rect class="hole" x="20.6" y="115" width="5" height="4" rx="1"/>
+              <rect class="hole" x="20.6" y="155" width="5" height="4" rx="1"/>
+              <rect class="hole" x="32.2" y="115" width="5" height="4" rx="1"/>
+              <rect class="hole" x="32.2" y="155" width="5" height="4" rx="1"/>
+              <rect class="hole" x="43.8" y="115" width="5" height="4" rx="1"/>
+              <rect class="hole" x="43.8" y="155" width="5" height="4" rx="1"/>
+              <rect class="hole" x="55.4" y="115" width="5" height="4" rx="1"/>
+              <rect class="hole" x="55.4" y="155" width="5" height="4" rx="1"/>
+              <rect class="hole" x="67.0" y="115" width="5" height="4" rx="1"/>
+              <rect class="hole" x="67.0" y="155" width="5" height="4" rx="1"/>
+              <rect class="hole" x="78.6" y="115" width="5" height="4" rx="1"/>
+              <rect class="hole" x="78.6" y="155" width="5" height="4" rx="1"/>
+              <rect class="hole" x="90.2" y="115" width="5" height="4" rx="1"/>
+              <rect class="hole" x="90.2" y="155" width="5" height="4" rx="1"/>
+              <rect x="9" y="122" width="26" height="30"/>
+              <path d="M9 146 H35"/>
+              <circle class="solid" cx="15.0" cy="138" r="6"/>
+              <rect x="39" y="122" width="26" height="30"/>
+              <path d="M39 146 H65"/>
+              <circle class="ghost" cx="45.0" cy="138" r="6"/>
+              <circle class="solid" cx="52.0" cy="138" r="6"/>
+              <rect x="69" y="122" width="26" height="30"/>
+              <path d="M69 146 H95"/>
+              <circle class="ghost" cx="82.0" cy="138" r="6"/>
+              <circle class="solid" cx="89.0" cy="138" r="6"/>
+            </g>
+            <g class="ink thin-solid" marker-end="url(#levjepa-arrow)">
+              <path d="M10 176 H96"/>
+            </g>
+            <text class="fig-label" x="104" y="180" text-anchor="start">t</text>
+            <g class="ink" marker-end="url(#levjepa-arrow)">
+              <path d="M102 51 C 116 51, 120 70, 130 76"/>
+              <path d="M102 137 C 116 137, 120 120, 130 114"/>
+            </g>
+            <polygon class="ink bg" points="134,54.0 180,72.0 180,118.0 134,136.0"/>
+            <text class="fig-math" x="157.0" y="102" text-anchor="middle">f<tspan class="fig-sub" dx="1" dy="4">θ</tspan></text>
+            <g class="ink thin dash">
+              <circle cx="258" cy="92" r="22"/>
+              <circle cx="258" cy="92" r="42"/>
+              <circle cx="258" cy="92" r="60"/>
+            </g>
+            <g class="cloud">
+              <circle cx="252.6" cy="102.7" r="2"/>
+              <circle cx="253.3" cy="85.4" r="2"/>
+              <circle cx="238.5" cy="87.5" r="2"/>
+              <circle cx="281.4" cy="100.9" r="2"/>
+              <circle cx="279.8" cy="97.2" r="2"/>
+              <circle cx="266.3" cy="95.9" r="2"/>
+              <circle cx="268.6" cy="102.5" r="2"/>
+              <circle cx="239.3" cy="82.2" r="2"/>
+              <circle cx="264.4" cy="91.0" r="2"/>
+              <circle cx="268.9" cy="78.5" r="2"/>
+              <circle cx="264.5" cy="100.3" r="2"/>
+              <circle cx="269.7" cy="117.1" r="2"/>
+              <circle cx="245.0" cy="76.5" r="2"/>
+              <circle cx="250.8" cy="89.8" r="2"/>
+              <circle cx="271.3" cy="97.2" r="2"/>
+              <circle cx="248.6" cy="71.9" r="2"/>
+              <circle cx="247.1" cy="117.6" r="2"/>
+              <circle cx="241.0" cy="97.1" r="2"/>
+              <circle cx="267.0" cy="60.7" r="2"/>
+              <circle cx="259.0" cy="119.4" r="2"/>
+              <circle cx="255.8" cy="74.8" r="2"/>
+              <circle cx="268.4" cy="90.7" r="2"/>
+              <circle cx="227.2" cy="109.4" r="2"/>
+              <circle cx="272.1" cy="111.9" r="2"/>
+              <circle cx="288.3" cy="99.6" r="2"/>
+              <circle cx="260.5" cy="64.7" r="2"/>
+              <circle cx="270.9" cy="79.2" r="2"/>
+              <circle cx="248.5" cy="65.4" r="2"/>
+              <circle cx="237.7" cy="80.8" r="2"/>
+              <circle cx="227.4" cy="97.0" r="2"/>
+              <circle cx="288.3" cy="104.1" r="2"/>
+              <circle cx="265.5" cy="76.5" r="2"/>
+              <circle cx="234.5" cy="112.5" r="2"/>
+              <circle cx="281.1" cy="95.3" r="2"/>
+            </g>
+            <g class="ink" marker-end="url(#levjepa-arrow)">
+              <path d="M182 86 C 212 80, 227 78, 244 82"/>
+              <path d="M182 106 C 212 110, 232 108, 260 101"/>
+            </g>
+            <path class="ink pull" d="M251 83 L 265 99"/>
+            <circle class="emb" cx="249" cy="81" r="5"/>
+            <circle class="emb" cx="267" cy="101" r="5"/>
+            <text class="fig-label" x="258" y="180" text-anchor="middle">𝒩(0, I)</text>
+            <defs>
+              <marker id="levjepa-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              </marker>
+              <pattern id="levjepa-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1" opacity=".6"/>
+              </pattern>
+            </defs>
+          </svg>
+        </div>
+        <div class="paper-info">
+          <p class="paper-title"><a href="https://levjepa.github.io/">LeVJEPA: Efficient &amp; Scalable Video Pretraining without the Heuristics</a></p>
+          <p class="paper-authors"><strong>Lukas Kuhn</strong>, Lucas Maes, Giuseppe Serra, Quentin Le Lidec, Yann LeCun, Randall Balestriero, Florian Buettner</p>
+          <p class="paper-venue">arXiv, 2026</p>
+          <p class="paper-links"><a href="https://levjepa.github.io/">project page</a> · <a href="https://arxiv.org/abs/2608.27395">arXiv</a> · <a href="https://github.com/galilai-group/levjepa">code</a> · <a href="https://huggingface.co/galilai-group/LeVJEPA-VideoMix-Large">checkpoints</a></p>
+          <p class="paper-desc">LeVJEPA is the first video encoder trained under LeJEPA's collapse-free objective, dropping the EMA target encoder, stop-gradient, and predictor entirely. A single encoder and projector trained with an invariance loss plus SIGReg matches or exceeds V-JEPA 2 across ViT-S/B/L at 5.6-20.8x less pretraining compute, and admits block-causal attention at no cost in accuracy.</p>
+        </div>
+      </li>
 
-    <div class="paper highlighted">
-      <div class="paper-thumb">
-        <img src="images/levjepa.png" alt="">
-      </div>
-      <div class="paper-info">
-        <a href="https://levjepa.github.io/">
-          <span class="papertitle">LeVJEPA: Efficient &amp; Scalable Video Pretraining without the Heuristics</span>
-        </a><br>
-        <strong>Lukas Kuhn</strong>,
-        <span>Lucas Maes</span>,
-        <span>Giuseppe Serra</span>,
-        <span>Quentin Le Lidec</span>,
-        <span>Yann LeCun</span>,
-        <span>Randall Balestriero</span>,
-        <span>Florian Buettner</span><br>
-        <em>arXiv</em>, 2026<br>
-        <a href="https://levjepa.github.io/">project page</a>
-        /
-        <a href="https://arxiv.org/abs/2608.27395">arXiv</a>
-        /
-        <a href="https://github.com/galilai-group/levjepa">code</a>
-        /
-        <a href="https://huggingface.co/galilai-group/LeVJEPA-VideoMix-Large">checkpoints</a>
-        <p>
-          LeVJEPA is the first video encoder trained under LeJEPA's collapse-free objective, dropping
-          the EMA target encoder, stop-gradient, and predictor entirely. A single encoder and projector
-          trained with an invariance loss plus SIGReg matches or exceeds V-JEPA 2 across ViT-S/B/L at
-          5.6-20.8x less pretraining compute, and admits block-causal attention at no cost in accuracy.
-        </p>
-      </div>
-    </div>
+      <li class="paper">
+        <div class="paper-thumb">
+          <svg class="fig" viewBox="0 0 330 190" role="img" aria-labelledby="levljepa-fig-title">
+            <title id="levljepa-fig-title">An image and a caption are encoded separately; each embedding predicts the other modality across a stop-gradient, and each modality is regularised towards its own Gaussian.</title>
+            <g class="ink">
+              <rect class="bg" x="6" y="20" width="76" height="56"/>
+              <path d="M6 64.8 L22.7 49.1 L37.9 59.2 L56.2 41.3 L82 61.4"/>
+              <circle cx="60.7" cy="35.7" r="6.2"/>
+            </g>
+            <g class="ink">
+              <rect class="bg" x="6" y="114" width="76" height="56" rx="3"/>
+            </g>
+            <g class="ink textline">
+              <path d="M14 128.0 H65.0"/>
+              <path d="M14 142.0 H53.0"/>
+              <path d="M14 156.0 H60.8"/>
+            </g>
+            <g class="ink" marker-end="url(#levljepa-arrow)">
+              <path d="M86 48 H104"/>
+              <path d="M86 142 H104"/>
+            </g>
+            <polygon class="ink bg" points="108,18.0 148,30.0 148,66.0 108,78.0"/>
+            <text class="fig-math sm" x="128.0" y="53" text-anchor="middle">f<tspan class="fig-sub" dx="1" dy="4">v</tspan></text>
+            <polygon class="ink bg" points="108,112.0 148,124.0 148,160.0 108,172.0"/>
+            <text class="fig-math sm" x="128.0" y="147" text-anchor="middle">f<tspan class="fig-sub" dx="1" dy="4">t</tspan></text>
+            <g class="ink thin dash">
+              <circle cx="200" cy="48" r="14"/>
+              <circle cx="200" cy="48" r="28"/>
+            </g>
+            <g class="cloud">
+              <circle cx="201.0" cy="61.8" r="2"/>
+              <circle cx="189.8" cy="58.9" r="2"/>
+              <circle cx="197.1" cy="45.1" r="2"/>
+              <circle cx="199.5" cy="56.0" r="2"/>
+              <circle cx="212.4" cy="47.7" r="2"/>
+              <circle cx="206.5" cy="37.3" r="2"/>
+              <circle cx="196.0" cy="43.2" r="2"/>
+              <circle cx="198.1" cy="44.5" r="2"/>
+              <circle cx="200.8" cy="33.3" r="2"/>
+              <circle cx="199.1" cy="50.6" r="2"/>
+              <circle cx="208.3" cy="38.7" r="2"/>
+              <circle cx="203.6" cy="44.6" r="2"/>
+              <circle cx="205.1" cy="53.8" r="2"/>
+              <circle cx="211.5" cy="45.5" r="2"/>
+              <circle cx="193.5" cy="41.3" r="2"/>
+              <circle cx="189.1" cy="47.5" r="2"/>
+            </g>
+            <g class="ink thin dash">
+              <circle cx="200" cy="142" r="14"/>
+              <circle cx="200" cy="142" r="28"/>
+            </g>
+            <g class="cloud">
+              <circle cx="212.1" cy="144.2" r="2"/>
+              <circle cx="214.9" cy="136.5" r="2"/>
+              <circle cx="204.4" cy="138.9" r="2"/>
+              <circle cx="191.9" cy="143.6" r="2"/>
+              <circle cx="186.2" cy="138.1" r="2"/>
+              <circle cx="207.7" cy="142.6" r="2"/>
+              <circle cx="200.6" cy="135.5" r="2"/>
+              <circle cx="201.8" cy="136.2" r="2"/>
+              <circle cx="195.8" cy="138.1" r="2"/>
+              <circle cx="201.9" cy="149.4" r="2"/>
+              <circle cx="183.9" cy="138.0" r="2"/>
+              <circle cx="207.3" cy="136.3" r="2"/>
+              <circle cx="195.7" cy="147.1" r="2"/>
+              <circle cx="202.5" cy="145.2" r="2"/>
+              <circle cx="195.3" cy="156.2" r="2"/>
+              <circle cx="216.6" cy="142.4" r="2"/>
+            </g>
+            <g class="ink" marker-end="url(#levljepa-arrow)">
+              <path d="M150 48 C 165 48, 175 44, 188 44"/>
+              <path d="M150 142 C 165 142, 175 146, 188 146"/>
+            </g>
+            <g class="ink pred" marker-end="url(#levljepa-arrow)">
+              <path d="M204 44 C 300 48, 300 142, 206 146"/>
+              <path d="M204 140 C 254 132, 254 58, 206 50"/>
+            </g>
+            <circle class="emb" cx="196" cy="44" r="5"/>
+            <circle class="emb" cx="196" cy="146" r="5"/>
+            <circle class="ink bg" cx="276" cy="95" r="11"/>
+            <text class="fig-label" x="276" y="101" text-anchor="middle">p</text>
+            <circle class="ink bg" cx="240" cy="95" r="11"/>
+            <text class="fig-label" x="240" y="101" text-anchor="middle">p</text>
+            <defs>
+              <marker id="levljepa-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              </marker>
+              <pattern id="levljepa-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1" opacity=".6"/>
+              </pattern>
+            </defs>
+          </svg>
+        </div>
+        <div class="paper-info">
+          <p class="paper-title"><a href="https://levljepa.github.io/">LeVLJEPA: End-to-End Vision-Language Pretraining Without Negatives</a></p>
+          <p class="paper-authors"><strong>Lukas Kuhn</strong>, Giuseppe Serra, Randall Balestriero, Florian Buettner</p>
+          <p class="paper-venue">arXiv, 2026</p>
+          <p class="paper-links"><a href="https://levljepa.github.io/">project page</a> · <a href="https://arxiv.org/abs/2607.00784">arXiv</a></p>
+          <p class="paper-desc">We introduce LeVLJEPA, an end-to-end non-contrastive vision-language pretraining method that learns through cross-modal prediction with stop-gradient targets and per-modality distributional regularization. LeVLJEPA produces strong dense semantic features for frozen VLM backbones and semantic segmentation, without negatives, temperature scaling, momentum encoders, or teacher-student schedules.</p>
+        </div>
+      </li>
 
-    <div class="paper highlighted">
-      <div class="paper-thumb">
-        <img src="images/levljepa.png" alt="">
-      </div>
-      <div class="paper-info">
-        <a href="https://levljepa.github.io/">
-          <span class="papertitle">LeVLJEPA: End-to-End Vision-Language Pretraining Without Negatives</span>
-        </a><br>
-        <strong>Lukas Kuhn</strong>,
-        <span>Giuseppe Serra</span>,
-        <span>Randall Balestriero</span>,
-        <span>Florian Buettner</span><br>
-        <em>arXiv</em>, 2026<br>
-        <a href="https://levljepa.github.io/">project page</a>
-        /
-        <a href="https://arxiv.org/abs/2607.00784">arXiv</a>
-        <p>
-          We introduce LeVLJEPA, an end-to-end non-contrastive vision-language pretraining method
-          that learns through cross-modal prediction with stop-gradient targets and per-modality
-          distributional regularization. LeVLJEPA produces strong dense semantic features for
-          frozen VLM backbones and semantic segmentation, without negatives, temperature scaling,
-          momentum encoders, or teacher-student schedules.
-        </p>
-      </div>
-    </div>
+      <li class="paper">
+        <div class="paper-thumb">
+          <svg class="fig" viewBox="0 0 330 190" role="img" aria-labelledby="nova-fig-title">
+            <title id="nova-fig-title">Two augmented views of an image are encoded and predict the embedding of a frozen text encoder, inside an isotropic Gaussian.</title>
+            <g class="ink">
+              <rect class="bg" x="6" y="14" width="64" height="44"/>
+              <path d="M6 49.2 L20.1 36.9 L32.9 44.8 L48.2 30.7 L70 46.6"/>
+              <circle cx="52.1" cy="26.3" r="4.8"/>
+            </g>
+            <g class="ink">
+              <rect class="bg" x="6" y="70" width="64" height="44"/>
+              <path d="M6 105.2 L20.1 92.9 L32.9 100.8 L48.2 86.7 L70 102.6"/>
+              <circle cx="38.0" cy="85.4" r="8.0"/>
+            </g>
+            <g class="ink">
+              <rect class="bg" x="6" y="134" width="64" height="40" rx="3"/>
+            </g>
+            <g class="ink textline">
+              <path d="M14 144.0 H54.8"/>
+              <path d="M14 154.0 H45.2"/>
+              <path d="M14 164.0 H51.4"/>
+            </g>
+            <g class="ink" marker-end="url(#nova-arrow)">
+              <path d="M74 36 C 86 36, 90 50, 98 54"/>
+              <path d="M74 92 C 86 92, 90 78, 98 74"/>
+              <path d="M74 154 H98"/>
+            </g>
+            <polygon class="ink bg" points="102,29.0 144,44.0 144,84.0 102,99.0"/>
+            <text class="fig-math" x="123.0" y="71" text-anchor="middle">f<tspan class="fig-sub" dx="1" dy="4">θ</tspan></text>
+            <polygon class="ink bg" points="102,134.0 144,141.0 144,167.0 102,174.0"/>
+            <polygon class="ink" points="102,134.0 144,141.0 144,167.0 102,174.0" style="fill:url(#nova-hatch)"/>
+            <text class="fig-math sm" x="123.0" y="159" text-anchor="middle">g</text>
+            <g class="ink thin dash">
+              <circle cx="250" cy="98" r="22"/>
+              <circle cx="250" cy="98" r="40"/>
+              <circle cx="250" cy="98" r="56"/>
+            </g>
+            <g class="cloud">
+              <circle cx="224.3" cy="105.9" r="2"/>
+              <circle cx="270.9" cy="87.2" r="2"/>
+              <circle cx="222.1" cy="96.6" r="2"/>
+              <circle cx="260.0" cy="121.1" r="2"/>
+              <circle cx="264.8" cy="108.0" r="2"/>
+              <circle cx="247.9" cy="92.2" r="2"/>
+              <circle cx="233.5" cy="74.1" r="2"/>
+              <circle cx="252.0" cy="101.1" r="2"/>
+              <circle cx="242.8" cy="96.7" r="2"/>
+              <circle cx="255.7" cy="112.5" r="2"/>
+              <circle cx="273.0" cy="102.4" r="2"/>
+              <circle cx="220.2" cy="94.4" r="2"/>
+              <circle cx="219.1" cy="98.0" r="2"/>
+              <circle cx="233.7" cy="102.5" r="2"/>
+              <circle cx="267.7" cy="70.2" r="2"/>
+              <circle cx="244.0" cy="111.9" r="2"/>
+              <circle cx="248.1" cy="105.8" r="2"/>
+              <circle cx="252.2" cy="76.9" r="2"/>
+              <circle cx="261.8" cy="80.9" r="2"/>
+              <circle cx="264.4" cy="98.0" r="2"/>
+              <circle cx="270.0" cy="85.4" r="2"/>
+              <circle cx="271.0" cy="95.4" r="2"/>
+              <circle cx="276.5" cy="111.1" r="2"/>
+              <circle cx="253.0" cy="81.6" r="2"/>
+              <circle cx="266.1" cy="107.8" r="2"/>
+              <circle cx="261.6" cy="108.7" r="2"/>
+              <circle cx="255.9" cy="102.4" r="2"/>
+              <circle cx="253.8" cy="85.4" r="2"/>
+              <circle cx="228.7" cy="89.7" r="2"/>
+              <circle cx="262.4" cy="129.7" r="2"/>
+              <circle cx="270.5" cy="120.1" r="2"/>
+              <circle cx="266.3" cy="112.7" r="2"/>
+              <circle cx="253.9" cy="114.2" r="2"/>
+              <circle cx="255.1" cy="118.4" r="2"/>
+            </g>
+            <g class="ink" marker-end="url(#nova-arrow)">
+              <path d="M148 58 C 190 50, 214 72, 232 82"/>
+              <path d="M148 70 C 190 70, 214 104, 238 112"/>
+              <path d="M148 154 C 200 154, 240 130, 258 106"/>
+            </g>
+            <path class="ink pull" d="M240 86 L 255 98 M245 110 L 256 103"/>
+            <circle class="emb" cx="237" cy="84" r="5"/>
+            <circle class="emb" cx="242" cy="113" r="5"/>
+            <circle class="emb hollow" cx="261" cy="100" r="6"/>
+            <text class="fig-label" x="250" y="182" text-anchor="middle">𝒩(0, I)</text>
+            <defs>
+              <marker id="nova-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              </marker>
+              <pattern id="nova-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1" opacity=".6"/>
+              </pattern>
+            </defs>
+          </svg>
+        </div>
+        <div class="paper-info">
+          <p class="paper-title"><a href="/NOVA">Non-Contrastive Vision-Language Learning with Predictive Embedding Alignment</a></p>
+          <p class="paper-authors"><strong>Lukas Kuhn</strong>, Giuseppe Serra, Florian Buettner</p>
+          <p class="paper-venue">CVPR MULA Workshop, 2026</p>
+          <p class="paper-links"><a href="/NOVA">project page</a> · <a href="https://arxiv.org/abs/2602.00653">arXiv</a></p>
+          <p class="paper-desc">We introduce NOVA, a non-contrastive vision-language alignment framework based on joint embedding prediction with distributional regularization. NOVA aligns visual representations to a frozen text encoder by predicting text embeddings from augmented image views, while enforcing an isotropic Gaussian structure via SIGReg.</p>
+        </div>
+      </li>
+      </ul>
 
-    <div class="paper">
-      <div class="paper-thumb">
-        <img src="images/nova.png" alt="">
-      </div>
-      <div class="paper-info">
-        <a href="/NOVA">
-          <span class="papertitle">Non-Contrastive Vision-Language Learning with Predictive Embedding Alignment</span>
-        </a><br>
-        <strong>Lukas Kuhn</strong>,
-        <span>Giuseppe Serra</span>,
-        <span>Florian Buettner</span><br>
-        <em>CVPR 2026 MULA Workshop</em>, 2026<br>
-        <a href="/NOVA">project page</a>
-        /
-        <a href="https://arxiv.org/abs/2602.00653">arXiv</a>
-        <p>
-          We introduce NOVA, a non-contrastive vision-language alignment framework based on joint
-          embedding prediction with distributional regularization. NOVA aligns visual representations
-          to a frozen text encoder by predicting text embeddings from augmented image views, while
-          enforcing an isotropic Gaussian structure via SIGReg. <br>
-        </p>
-      </div>
-    </div>
+      <h3>Other Work</h3>
+      <ul class="paper-list">
+      <li class="paper">
+        <div class="paper-thumb">
+          <svg class="fig" viewBox="0 0 330 190" role="img" aria-labelledby="lvlmva-fig-title">
+            <title id="lvlmva-fig-title">A domain expert's knowledge is translated by a large vision-language model into feedback that moves a small task model's attention off a spurious feature.</title>
+            <g class="ink">
+              <circle class="bg" cx="34" cy="96" r="11"/>
+              <path class="bg" d="M14 136 C 14 116, 54 116, 54 136 Z"/>
+            </g>
+            <g class="ink">
+              <path class="bg" d="M20 26 H92 Q98 26 98 32 V58 Q98 64 92 64 H46 L36 76 L38 64 H20 Q14 64 14 58 V32 Q14 26 20 26 Z"/>
+            </g>
+            <g class="ink textline">
+              <path d="M24 38 H86 M24 47 H76 M24 56 H64"/>
+            </g>
+            <g class="ink" marker-end="url(#lvlmva-arrow)">
+              <path d="M102 46 C 114 46, 120 62, 122 74"/>
+            </g>
+            <rect class="ink bg" x="112" y="76" width="64" height="40" rx="8"/>
+            <text class="fig-sc" x="144.0" y="100.5" text-anchor="middle">LVLM</text>
+            <g class="ink" marker-end="url(#lvlmva-arrow)">
+              <path d="M180 96 H250"/>
+            </g>
+            <text class="fig-sc sm" x="214" y="88" text-anchor="middle">feedback</text>
+            <polygon class="ink bg" points="256,69.0 294,80.0 294,112.0 256,123.0"/>
+            <text class="fig-math sm" x="275.0" y="101" text-anchor="middle">f</text>
+            <g class="ink">
+              <rect class="bg" x="228" y="136" width="92" height="50"/>
+              <path d="M246 176 C 252 158, 274 154, 284 166 L 296 162 L 290 172 C 280 182, 258 184, 246 176 Z"/>
+              <circle cx="282" cy="163" r="1.6" class="solid"/>
+              <rect x="298" y="141" width="16" height="12" style="fill:url(#lvlmva-hatch)"/>
+              <path class="cross" d="M294 138 L 318 156 M318 138 L 294 156"/>
+              <ellipse class="dash" cx="268" cy="169" rx="30" ry="15"/>
+            </g>
+            <g class="ink" marker-end="url(#lvlmva-arrow)">
+              <path d="M275 132 V114"/>
+            </g>
+            <defs>
+              <marker id="lvlmva-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              </marker>
+              <pattern id="lvlmva-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1" opacity=".6"/>
+              </pattern>
+            </defs>
+          </svg>
+        </div>
+        <div class="paper-info">
+          <p class="paper-title"><a href="https://arxiv.org/abs/2512.21985">LVLM-Aided Alignment of Task-Specific Vision Models</a></p>
+          <p class="paper-authors">Alexander Koeber, <strong>Lukas Kuhn</strong>, Ingo Thon, Florian Buettner</p>
+          <p class="paper-venue">CVPR, 2026</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2512.21985">arXiv</a></p>
+          <p class="paper-desc">Small vision models in high-stakes domains often learn spurious correlations that don't align with human expertise. LVLM-VA uses large vision-language models as a bridge between domain experts and task-specific models, translating human knowledge into actionable feedback that reduces reliance on spurious features without requiring fine-grained annotations.</p>
+        </div>
+      </li>
 
-    <!-- ── Other work ── -->
-    <div class="paper-section-label">Other Work</div>
+      <li class="paper">
+        <div class="paper-thumb">
+          <svg class="fig" viewBox="0 0 330 190" role="img" aria-labelledby="asm-fig-title">
+            <title id="asm-fig-title">Shortcut tokens in a vision transformer are found without supervision, named by a multimodal LLM, and masked out.</title>
+            <g class="ink">
+              <rect class="bg" x="8" y="50" width="88" height="88"/>
+              <path class="thin" d="M30 50 V138 M8 72 H96"/>
+              <path class="thin" d="M52 50 V138 M8 94 H96"/>
+              <path class="thin" d="M74 50 V138 M8 116 H96"/>
+              <path d="M28 108 C 34 86, 60 82, 70 98 L 82 94 L 76 104 C 66 116, 40 120, 28 108 Z"/>
+              <circle class="solid" cx="68" cy="95" r="1.6"/>
+              <rect x="78" y="55" width="14" height="12" style="fill:url(#asm-hatch)"/>
+              <circle class="dash" cx="85.0" cy="61.0" r="17"/>
+            </g>
+            <g class="ink" marker-end="url(#asm-arrow)">
+              <path d="M110 94 H130"/>
+            </g>
+            <rect class="ink bg" x="132" y="74" width="66" height="40" rx="8"/>
+            <text class="fig-sc" x="165.0" y="98.5" text-anchor="middle">MLLM</text>
+            <g class="ink" marker-end="url(#asm-arrow)">
+              <path d="M200 94 H222"/>
+            </g>
+            <g class="ink">
+              <rect class="bg" x="232" y="50" width="88" height="88"/>
+              <path class="thin" d="M254 50 V138 M232 72 H320"/>
+              <path class="thin" d="M276 50 V138 M232 94 H320"/>
+              <path class="thin" d="M298 50 V138 M232 116 H320"/>
+              <path d="M252 108 C 258 86, 284 82, 294 98 L 306 94 L 300 104 C 290 116, 264 120, 252 108 Z"/>
+              <circle class="solid" cx="292" cy="95" r="1.6"/>
+              <rect class="solid faint" x="298" y="50" width="22" height="22"/>
+            </g>
+            <text class="fig-sc" x="52" y="166" text-anchor="middle">detect</text>
+            <text class="fig-sc" x="276" y="166" text-anchor="middle">mitigate</text>
+            <defs>
+              <marker id="asm-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              </marker>
+              <pattern id="asm-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1" opacity=".6"/>
+              </pattern>
+            </defs>
+          </svg>
+        </div>
+        <div class="paper-info">
+          <p class="paper-title"><a href="https://lukas-kuhn.github.io/shortcut-detection-mitigation-page/">Efficient Unsupervised Shortcut Learning Detection and Mitigation in Transformers</a></p>
+          <p class="paper-authors"><strong>Lukas Kuhn</strong>, Sari Sadiya, Joerg Schlotterer, Florian Buettner, Christin Seifert, Gemma Roig</p>
+          <p class="paper-venue">ICCV, 2025</p>
+          <p class="paper-links"><a href="https://lukas-kuhn.github.io/shortcut-detection-mitigation-page/">project page</a> · <a href="https://arxiv.org/abs/2501.00942">arXiv</a></p>
+          <p class="paper-desc">By leveraging MLLMs and the representational structure of the Transformer architecture we detect and mitigate shortcuts completely unsupervised.</p>
+        </div>
+      </li>
 
-    <!-- CVPR 2026 -->
-    <div class="paper">
-      <div class="paper-thumb">
-        <img src="images/lvlmva.png" alt="">
-      </div>
-      <div class="paper-info">
-        <a href="https://arxiv.org/abs/2512.21985">
-          <span class="papertitle">LVLM-Aided Alignment of Task-Specific Vision Models</span>
-        </a><br>
-        <span>Alexander Koeber</span>,
-        <strong>Lukas Kuhn</strong>,
-        <span>Ingo Thon</span>,
-        <span>Florian Buettner</span><br>
-        <em>CVPR</em>, 2026<br>
-        <a href="https://arxiv.org/abs/2512.21985">arXiv</a>
-        <p>
-          Small vision models in high-stakes domains often learn spurious correlations that don't
-          align with human expertise. LVLM-VA uses large vision-language models as a bridge between
-          domain experts and task-specific models, translating human knowledge into actionable feedback
-          that reduces reliance on spurious features without requiring fine-grained annotations.
-        </p>
-      </div>
-    </div>
+      <li class="paper">
+        <div class="paper-thumb">
+          <svg class="fig" viewBox="0 0 330 190" role="img" aria-labelledby="nas-fig-title">
+            <title id="nas-fig-title">Evolutionary architecture search for brain alignment yields networks whose layers map onto the visual hierarchy V1, V2, V4, IT.</title>
+            <g class="ink">
+              <path class="" d="M14 100 L40 68"/>
+              <path class="thin" d="M14 100 L40 100"/>
+              <path class="thin" d="M14 100 L40 132"/>
+              <path class="thin" d="M40 68 L66 52"/>
+              <path class="" d="M40 68 L66 80"/>
+              <path class="thin" d="M40 132 L66 112"/>
+              <path class="thin" d="M40 132 L66 144"/>
+              <circle class="solid" cx="14" cy="100" r="4"/>
+              <circle class="solid" cx="40" cy="68" r="4"/>
+              <circle class="bg" cx="40" cy="100" r="4"/>
+              <circle class="bg" cx="40" cy="132" r="4"/>
+              <circle class="bg" cx="66" cy="52" r="4"/>
+              <circle class="solid" cx="66" cy="80" r="4"/>
+              <circle class="bg" cx="66" cy="112" r="4"/>
+              <circle class="bg" cx="66" cy="144" r="4"/>
+            </g>
+            <g class="ink" marker-end="url(#nas-arrow)">
+              <path d="M78 80 C 96 80, 100 96, 112 100"/>
+            </g>
+            <g class="ink">
+              <path class="bg" d="M123.0 150 h66 l8 -8 h-66 z"/><rect class="bg" x="123.0" y="150" width="66" height="14"/><path class="bg" d="M189.0 150 l8 -8 v14 l-8 8 z"/>
+              <path class="bg" d="M128.0 116 h56 l8 -8 h-56 z"/><rect class="bg" x="128.0" y="116" width="56" height="14"/><path class="bg" d="M184.0 116 l8 -8 v14 l-8 8 z"/>
+              <path class="bg" d="M133.0 82 h46 l8 -8 h-46 z"/><rect class="bg" x="133.0" y="82" width="46" height="14"/><path class="bg" d="M179.0 82 l8 -8 v14 l-8 8 z"/>
+              <path class="bg" d="M138.0 48 h36 l8 -8 h-36 z"/><rect class="bg" x="138.0" y="48" width="36" height="14"/><path class="bg" d="M174.0 48 l8 -8 v14 l-8 8 z"/>
+            </g>
+            <g class="ink thin dash">
+              <path d="M201 156 H250"/>
+              <path d="M196 122 H250"/>
+              <path d="M191 88 H250"/>
+              <path d="M186 54 H250"/>
+            </g>
+            <text class="fig-sc" x="262" y="161" text-anchor="start">V1</text>
+            <text class="fig-sc" x="262" y="127" text-anchor="start">V2</text>
+            <text class="fig-sc" x="262" y="93" text-anchor="start">V4</text>
+            <text class="fig-sc" x="262" y="59" text-anchor="start">IT</text>
+            <g class="ink thin-solid" marker-end="url(#nas-arrow)">
+              <path d="M310 164 V40"/>
+            </g>
+            <defs>
+              <marker id="nas-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              </marker>
+              <pattern id="nas-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1" opacity=".6"/>
+              </pattern>
+            </defs>
+          </svg>
+        </div>
+        <div class="paper-info">
+          <p class="paper-title"><a href="https://arxiv.org/abs/2502.11141">Cognitive Neural Architecture Search Reveals Hierarchical Entailment</a></p>
+          <p class="paper-authors"><strong>Lukas Kuhn</strong>, Sari Sadiya, Gemma Roig</p>
+          <p class="paper-venue">ICLR ReAlign, 2025</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2502.11141">arXiv</a></p>
+          <p class="paper-desc">Optimizing convolutional network architectures for brain-alignment via evolutionary neural architecture search results in models with clear representational hierarchies, surpassing even pretrained classification models on brain-alignment scores.</p>
+        </div>
+      </li>
 
-    <!-- ICCV 2025 -->
-    <div class="paper highlighted">
-      <div class="paper-thumb">
-        <img src="images/asm.png" alt="">
-      </div>
-      <div class="paper-info">
-        <a href="https://lukas-kuhn.github.io/shortcut-detection-mitigation-page/">
-          <span class="papertitle">Efficient Unsupervised Shortcut Learning Detection and Mitigation in Transformers</span>
-        </a><br>
-        <strong>Lukas Kuhn</strong>,
-        <span>Sari Sadiya</span>,
-        <span>Joerg Schlotterer</span>,
-        <span>Florian Buettner</span>,
-        <span>Christin Seifert</span>,
-        <span>Gemma Roig</span><br>
-        <em>ICCV</em>, 2025<br>
-        <a href="https://lukas-kuhn.github.io/shortcut-detection-mitigation-page/">project page</a>
-        /
-        <a href="https://arxiv.org/abs/2501.00942">arXiv</a>
-        <p>
-          By leveraging MLLMs and the representational structure of the Transformer architecture we
-          detect and mitigate shortcuts completely unsupervised.
-        </p>
-      </div>
-    </div>
+      <li class="paper">
+        <div class="paper-thumb">
+          <svg class="fig" viewBox="0 0 330 190" role="img" aria-labelledby="auditor-fig-title">
+            <title id="auditor-fig-title">A team of agents probes a clinical image model and writes a report on how its performance is likely to degrade in deployment.</title>
+            <g class="ink">
+              <rect class="bg" x="6" y="48" width="76" height="92" rx="4"/>
+              <path d="M42 54 V134"/>
+            </g>
+            <g class="ink thin">
+              <path d="M40 66 C 30 62, 20 68, 16 76"/><path d="M44 66 C 54 62, 64 68, 68 76"/>
+              <path d="M40 82 C 30 78, 20 84, 16 92"/><path d="M44 82 C 54 78, 64 84, 68 92"/>
+              <path d="M40 98 C 30 94, 20 100, 16 108"/><path d="M44 98 C 54 94, 64 100, 68 108"/>
+              <path d="M40 114 C 30 110, 20 116, 16 124"/><path d="M44 114 C 54 110, 64 116, 68 124"/>
+            </g>
+            <g class="ink" marker-end="url(#auditor-arrow)">
+              <path d="M86 94 H100"/>
+            </g>
+            <polygon class="ink bg" points="104,66.0 140,77.0 140,111.0 104,122.0"/>
+            <text class="fig-math sm" x="122.0" y="99" text-anchor="middle">f</text>
+            <g class="ink" marker-end="url(#auditor-arrow)">
+              <path d="M144 94 H160"/>
+            </g>
+            <g class="ink">
+              <path class="thin" d="M180 76 L 212 76 L 196 116 Z"/>
+              <rect class="bg" x="169" y="67" width="22" height="18" rx="4"/><path d="M180 67 V62"/><circle class="solid" cx="180" cy="61" r="2"/><circle class="solid" cx="175.5" cy="75" r="2"/><circle class="solid" cx="184.5" cy="75" r="2"/>
+              <rect class="bg" x="201" y="67" width="22" height="18" rx="4"/><path d="M212 67 V62"/><circle class="solid" cx="212" cy="61" r="2"/><circle class="solid" cx="207.5" cy="75" r="2"/><circle class="solid" cx="216.5" cy="75" r="2"/>
+              <rect class="bg" x="185" y="107" width="22" height="18" rx="4"/><path d="M196 107 V102"/><circle class="solid" cx="196" cy="101" r="2"/><circle class="solid" cx="191.5" cy="115" r="2"/><circle class="solid" cx="200.5" cy="115" r="2"/>
+            </g>
+            <g class="ink" marker-end="url(#auditor-arrow)">
+              <path d="M226 94 H240"/>
+            </g>
+            <g class="ink">
+              <path class="bg" d="M244 30 H302 L 320 48 V162 H244 Z"/>
+              <path d="M302 30 V48 H320"/>
+            </g>
+            <g class="ink textline">
+              <path class="bold" d="M252 44 H290"/>
+              <path d="M252 56 H312 M252 66 H306"/>
+              <path d="M252 142 H312 M252 152 H296"/>
+            </g>
+            <g class="ink">
+              <path class="thin-solid" d="M254 80 V128 H312"/>
+              <path d="M258 88 L 272 92 L 286 106 L 304 120"/>
+              <circle class="solid" cx="258" cy="88" r="2"/><circle class="solid" cx="272" cy="92" r="2"/>
+              <circle class="solid" cx="286" cy="106" r="2"/><circle class="solid" cx="304" cy="120" r="2"/>
+            </g>
+            <defs>
+              <marker id="auditor-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              </marker>
+              <pattern id="auditor-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1" opacity=".6"/>
+              </pattern>
+            </defs>
+          </svg>
+        </div>
+        <div class="paper-info">
+          <p class="paper-title"><a href="https://arxiv.org/abs/2507.05755">An Autonomous Agent for Auditing and Improving the Reliability of Clinical AI Models</a></p>
+          <p class="paper-authors"><strong>Lukas Kuhn</strong>, Florian Buettner</p>
+          <p class="paper-venue">MICCAI MedAgent, 2025</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2507.05755">arXiv</a></p>
+          <p class="paper-desc">Multi-agent architecture that generates interpretable reports explaining how much computer vision model performance likely degrades during deployment, discussing specific failure modes and identifying root causes and mitigation strategies.</p>
+        </div>
+      </li>
 
-    <!-- ICLR ReAlign 2025 -->
-    <div class="paper">
-      <div class="paper-thumb">
-        <img src="images/realignmethod.png" alt="">
-      </div>
-      <div class="paper-info">
-        <a href="https://arxiv.org/abs/2502.11141">
-          <span class="papertitle">Cognitive Neural Architecture Search Reveals Hierarchical Entailment</span>
-        </a><br>
-        <strong>Lukas Kuhn</strong>,
-        <span>Sari Sadiya</span>,
-        <span>Gemma Roig</span><br>
-        <em>ICLR ReAlign</em>, 2025<br>
-        <a href="https://arxiv.org/abs/2502.11141">arXiv</a>
-        <p>
-          Optimizing convolutional network architectures for brain-alignment via evolutionary neural
-          architecture search results in models with clear representational hierarchies, surpassing
-          even pretrained classification models on brain-alignment scores.
-        </p>
-      </div>
-    </div>
+      <li class="paper">
+        <div class="paper-thumb">
+          <svg class="fig" viewBox="0 0 330 190" role="img" aria-labelledby="entropy-fig-title">
+            <title id="entropy-fig-title">A language model samples several answers; their entropy is calibrated into a confidence, which becomes a reinforcement-learning reward.</title>
+            <rect class="ink bg" x="6" y="68" width="46" height="44" rx="8"/>
+            <text class="fig-sc" x="29.0" y="94.5" text-anchor="middle">LLM</text>
+            <g class="ink" marker-end="url(#entropy-arrow)">
+              <path d="M54 90 C 70 90, 72 40, 86 40"/>
+              <path d="M54 90 C 70 90, 72 70, 86 70"/>
+              <path d="M54 90 C 70 90, 72 100, 86 100"/>
+              <path d="M54 90 C 70 90, 72 130, 86 130"/>
+            </g>
+            <rect class="ink bg" x="90" y="29" width="22" height="22" rx="4"/>
+            <text class="fig-label" x="101.0" y="44.5" text-anchor="middle">A</text>
+            <rect class="ink bg" x="90" y="59" width="22" height="22" rx="4"/>
+            <text class="fig-label" x="101.0" y="74.5" text-anchor="middle">A</text>
+            <rect class="ink bg" x="90" y="89" width="22" height="22" rx="4"/>
+            <text class="fig-label" x="101.0" y="104.5" text-anchor="middle">B</text>
+            <rect class="ink bg" x="90" y="119" width="22" height="22" rx="4"/>
+            <text class="fig-label" x="101.0" y="134.5" text-anchor="middle">A</text>
+            <g class="ink" marker-end="url(#entropy-arrow)">
+              <path d="M118 85 H134"/>
+            </g>
+            <g class="ink">
+              <path class="thin-solid" d="M138 140 H190"/>
+              <rect class="bg" x="144" y="80" width="16" height="60" style="fill:url(#entropy-hatch)"/>
+              <rect class="bg" x="168" y="120" width="16" height="20" style="fill:url(#entropy-hatch)"/>
+            </g>
+            <text class="fig-label" x="152" y="156" text-anchor="middle">A</text>
+            <text class="fig-label" x="176" y="156" text-anchor="middle">B</text>
+            <text class="fig-math sm" x="164" y="66" text-anchor="middle">H</text>
+            <g class="ink" marker-end="url(#entropy-arrow)">
+              <path d="M192 100 H204"/>
+            </g>
+            <g class="ink">
+              <path class="thin-solid" d="M210 36 V140 H316"/>
+            </g>
+            <path class="ink" d="M210.0 139.6 L212.0 139.5 L214.0 139.4 L216.0 139.3 L218.0 139.1 L220.0 138.9 L222.0 138.6 L224.0 138.3 L226.0 137.9 L228.0 137.3 L230.0 136.7 L232.0 135.9 L234.0 134.9 L236.0 133.8 L238.0 132.3 L240.0 130.6 L242.0 128.6 L244.0 126.1 L246.0 123.3 L248.0 120.0 L250.0 116.2 L252.0 112.0 L254.0 107.4 L256.0 102.5 L258.0 97.3 L260.0 92.0 L262.0 86.7 L264.0 81.5 L266.0 76.6 L268.0 72.0 L270.0 67.8 L272.0 64.0 L274.0 60.7 L276.0 57.9 L278.0 55.4 L280.0 53.4 L282.0 51.7 L284.0 50.2 L286.0 49.1 L288.0 48.1 L290.0 47.3 L292.0 46.7 L294.0 46.1 L296.0 45.7 L298.0 45.4 L300.0 45.1 L302.0 44.9 L304.0 44.7 L306.0 44.6 L308.0 44.5 L310.0 44.4"/>
+            <circle class="emb" cx="254" cy="107.43261140151844" r="4"/>
+            <text class="fig-math sm" x="300" y="52" text-anchor="middle">p</text>
+            <g class="ink dash" marker-end="url(#entropy-arrow)">
+              <path d="M262 150 C 262 186, 40 186, 30 116"/>
+            </g>
+            <text class="fig-sc sm" x="146" y="182" text-anchor="middle">reward</text>
+            <defs>
+              <marker id="entropy-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              </marker>
+              <pattern id="entropy-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1" opacity=".6"/>
+              </pattern>
+            </defs>
+          </svg>
+        </div>
+        <div class="paper-info">
+          <span class="award">Student Paper Award</span>
+          <p class="paper-title"><a href="https://arxiv.org/abs/2603.06317">From Entropy to Calibrated Uncertainty: Training Language Models to Reason About Uncertainty</a></p>
+          <p class="paper-authors">Azza Jenane, Nassim Walha, <strong>Lukas Kuhn</strong>, Florian Buettner</p>
+          <p class="paper-venue">AISTATS 2026 Calibration for Modern AI Workshop, 2026</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2603.06317">arXiv</a></p>
+          <p class="paper-desc">We introduce a pipeline for post-training language models to efficiently estimate calibrated uncertainty in their responses, combining entropy-based scoring, calibration, and reinforcement learning to improve interpretability and reliability.</p>
+        </div>
+      </li>
 
-    <!-- MICCAI MedAgent 2025 -->
-    <div class="paper">
-      <div class="paper-thumb">
-        <img src="images/modelauditorworkflow.png" alt="">
-      </div>
-      <div class="paper-info">
-        <a href="https://arxiv.org/abs/2507.05755">
-          <span class="papertitle">An Autonomous Agent for Auditing and Improving the Reliability of Clinical AI Models</span>
-        </a><br>
-        <strong>Lukas Kuhn</strong>,
-        <span>Florian Buettner</span><br>
-        <em>MICCAI MedAgent</em>, 2025<br>
-        <a href="https://arxiv.org/abs/2507.05755">arXiv</a>
-        <p>
-          Multi-agent architecture that generates interpretable reports explaining how much computer
-          vision model performance likely degrades during deployment, discussing specific failure modes
-          and identifying root causes and mitigation strategies.
-        </p>
-      </div>
-    </div>
+      <li class="paper">
+        <div class="paper-thumb">
+          <svg class="fig" viewBox="0 0 330 190" role="img" aria-labelledby="calibration-fig-title">
+            <title id="calibration-fig-title">Reliability diagrams: foundation models are underconfident in distribution (accuracy above the diagonal) but well calibrated under distribution shift.</title>
+            <g class="ink">
+              <path class="thin dash" d="M16 144 L126 34"/>
+              <rect class="bg" x="16.0" y="108.8" width="18.3" height="35.2" style="fill:url(#calibration-hatch)"/>
+              <rect class="bg" x="34.3" y="83.5" width="18.3" height="60.5" style="fill:url(#calibration-hatch)"/>
+              <rect class="bg" x="52.7" y="64.8" width="18.3" height="79.2" style="fill:url(#calibration-hatch)"/>
+              <rect class="bg" x="71.0" y="49.4" width="18.3" height="94.6" style="fill:url(#calibration-hatch)"/>
+              <rect class="bg" x="89.3" y="39.5" width="18.3" height="104.5" style="fill:url(#calibration-hatch)"/>
+              <rect class="bg" x="107.7" y="35.1" width="18.3" height="108.9" style="fill:url(#calibration-hatch)"/>
+              <path class="thin-solid" d="M16 30 V144 H130"/>
+              <path class="thin dash" d="M200 144 L310 34"/>
+              <rect class="bg" x="200.0" y="133.0" width="18.3" height="11.0" style="fill:url(#calibration-hatch)"/>
+              <rect class="bg" x="218.3" y="114.3" width="18.3" height="29.7" style="fill:url(#calibration-hatch)"/>
+              <rect class="bg" x="236.7" y="96.7" width="18.3" height="47.3" style="fill:url(#calibration-hatch)"/>
+              <rect class="bg" x="255.0" y="78.0" width="18.3" height="66.0" style="fill:url(#calibration-hatch)"/>
+              <rect class="bg" x="273.3" y="60.4" width="18.3" height="83.6" style="fill:url(#calibration-hatch)"/>
+              <rect class="bg" x="291.7" y="41.7" width="18.3" height="102.3" style="fill:url(#calibration-hatch)"/>
+              <path class="thin-solid" d="M200 30 V144 H314"/>
+            </g>
+            <g class="ink" marker-end="url(#calibration-arrow)">
+              <path d="M138 90 C 156 80, 172 80, 188 90"/>
+            </g>
+            <text class="fig-sc" x="71" y="170" text-anchor="middle">in-dist.</text>
+            <text class="fig-sc" x="255" y="170" text-anchor="middle">shift</text>
+            <defs>
+              <marker id="calibration-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              </marker>
+              <pattern id="calibration-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1" opacity=".6"/>
+              </pattern>
+            </defs>
+          </svg>
+        </div>
+        <div class="paper-info">
+          <p class="paper-title"><a href="https://arxiv.org/abs/2506.09593">Beyond Overconfidence: Foundation Models Redefine Calibration in Deep Neural Networks</a></p>
+          <p class="paper-authors">Achim Heckler, <strong>Lukas Kuhn</strong>, Florian Buettner</p>
+          <p class="paper-venue">arXiv, 2025</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2506.09593">arXiv</a></p>
+          <p class="paper-desc">Empirical analysis of vision foundation models showing they tend to be underconfident on in-distribution predictions, resulting in higher calibration errors, while demonstrating improved calibration under distribution shifts.</p>
+        </div>
+      </li>
+      </ul>
+    </section>
+  </main>
 
-    <!-- AISTATS Workshop 2026 -->
-    <div class="paper">
-      <div class="paper-thumb">
-        <img src="images/entropycalibrated.png" alt="">
-      </div>
-      <div class="paper-info">
-        <div class="award-badge">🏆&nbsp;Student Paper Award</div><br>
-        <a href="https://arxiv.org/abs/2603.06317">
-          <span class="papertitle">From Entropy to Calibrated Uncertainty: Training Language Models to Reason About Uncertainty</span>
-        </a><br>
-        <span>Azza Jenane</span>,
-        <span>Nassim Walha</span>,
-        <strong>Lukas Kuhn</strong>,
-        <span>Florian Buettner</span><br>
-        <em>AISTATS 2026 Calibration for Modern AI Workshop</em>, 2026<br>
-        <a href="https://arxiv.org/abs/2603.06317">arXiv</a>
-        <p>
-          We introduce a pipeline for post-training language models to efficiently estimate calibrated
-          uncertainty in their responses, combining entropy-based scoring, calibration, and reinforcement
-          learning to improve interpretability and reliability.
-        </p>
-      </div>
-    </div>
+  <footer class="site-footer">
+    Typography after <a href="https://www.greene.sh/">greene.sh</a>; layout after <a href="https://jonbarron.github.io/">Jon Barron</a>.
+  </footer>
 
-    <!-- arXiv -->
-    <div class="paper">
-      <div class="paper-thumb">
-        <img src="images/beyondcalibration.png" alt="">
-      </div>
-      <div class="paper-info">
-        <a href="https://arxiv.org/abs/2506.09593">
-          <span class="papertitle">Beyond Overconfidence: Foundation Models Redefine Calibration in Deep Neural Networks</span>
-        </a><br>
-        <span>Achim Heckler</span>,
-        <strong>Lukas Kuhn</strong>,
-        <span>Florian Buettner</span><br>
-        <em>arXiv</em>, 2025<br>
-        <a href="https://arxiv.org/abs/2506.09593">arXiv</a>
-        <p>
-          Empirical analysis of vision foundation models showing they tend to be underconfident on
-          in-distribution predictions, resulting in higher calibration errors, while demonstrating
-          improved calibration under distribution shifts.
-        </p>
-      </div>
-    </div>
-
-  </div><!-- /papers -->
-
-  <p class="attribution">
-    Design after <a href="https://jonbarron.github.io/">Jon Barron</a>
-  </p>
-
-</div>
+  <script>
+    (() => {
+      const btn = document.querySelector(".theme-toggle");
+      const mq = window.matchMedia("(prefers-color-scheme: dark)");
+      const moon = btn.querySelector('[data-icon="moon"]');
+      const sun = btn.querySelector('[data-icon="sun"]');
+      const current = () => document.documentElement.dataset.theme || (mq.matches ? "dark" : "light");
+      const sync = () => { const d = current() === "dark"; moon.hidden = d; sun.hidden = !d; };
+      btn.addEventListener("click", () => {
+        const next = current() === "dark" ? "light" : "dark";
+        document.documentElement.dataset.theme = next;
+        try { localStorage.setItem("site-theme", next); } catch {}
+        sync();
+      });
+      mq.addEventListener("change", sync);
+      sync();
+    })();
+  </script>
 </body>
 </html>

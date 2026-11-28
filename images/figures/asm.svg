@@ -1,0 +1,40 @@
+<svg class="fig" viewBox="0 0 330 190" role="img" aria-labelledby="asm-fig-title">
+  <title id="asm-fig-title">Shortcut tokens in a vision transformer are found without supervision, named by a multimodal LLM, and masked out.</title>
+  <g class="ink">
+    <rect class="bg" x="8" y="50" width="88" height="88"/>
+    <path class="thin" d="M30 50 V138 M8 72 H96"/>
+    <path class="thin" d="M52 50 V138 M8 94 H96"/>
+    <path class="thin" d="M74 50 V138 M8 116 H96"/>
+    <path d="M28 108 C 34 86, 60 82, 70 98 L 82 94 L 76 104 C 66 116, 40 120, 28 108 Z"/>
+    <circle class="solid" cx="68" cy="95" r="1.6"/>
+    <rect x="78" y="55" width="14" height="12" style="fill:url(#asm-hatch)"/>
+    <circle class="dash" cx="85.0" cy="61.0" r="17"/>
+  </g>
+  <g class="ink" marker-end="url(#asm-arrow)">
+    <path d="M110 94 H130"/>
+  </g>
+  <rect class="ink bg" x="132" y="74" width="66" height="40" rx="8"/>
+  <text class="fig-sc" x="165.0" y="98.5" text-anchor="middle">MLLM</text>
+  <g class="ink" marker-end="url(#asm-arrow)">
+    <path d="M200 94 H222"/>
+  </g>
+  <g class="ink">
+    <rect class="bg" x="232" y="50" width="88" height="88"/>
+    <path class="thin" d="M254 50 V138 M232 72 H320"/>
+    <path class="thin" d="M276 50 V138 M232 94 H320"/>
+    <path class="thin" d="M298 50 V138 M232 116 H320"/>
+    <path d="M252 108 C 258 86, 284 82, 294 98 L 306 94 L 300 104 C 290 116, 264 120, 252 108 Z"/>
+    <circle class="solid" cx="292" cy="95" r="1.6"/>
+    <rect class="solid faint" x="298" y="50" width="22" height="22"/>
+  </g>
+  <text class="fig-sc" x="52" y="166" text-anchor="middle">detect</text>
+  <text class="fig-sc" x="276" y="166" text-anchor="middle">mitigate</text>
+  <defs>
+    <marker id="asm-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    </marker>
+    <pattern id="asm-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1" opacity=".6"/>
+    </pattern>
+  </defs>
+</svg>
