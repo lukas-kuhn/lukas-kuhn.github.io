@@ -353,6 +353,54 @@ def calibration(n):
     ])
 
 
+@fig("scaling", "images/scaling.png",
+     "Loss curves of LeVJEPA encoders of increasing size against compute on log axes; their lower envelope forms the compute-optimal power-law frontier above an irreducible loss floor.")
+def scaling(n):
+    X0, X1, Y0, Y1 = 40, 312, 164, 22          # plot box (y grows downward)
+    X = lambda x: X0 + x * (X1 - X0)
+    Y = lambda y: Y0 - y * (Y0 - Y1)
+    floor = 0.10
+    sizes = 5
+    curves, env = [], {}
+    xs = [i / 200 for i in range(201)]
+    for k in range(sizes):
+        start, plateau = 0.02 + 0.13 * k, 0.56 - 0.095 * k
+        pts = []
+        for x in xs:
+            if x < start:
+                continue
+            y = plateau - 0.06 * (x - start) + (0.95 - plateau) * math.exp(-(x - start) / 0.16)
+            pts.append((x, y))
+            env[x] = min(env.get(x, 9), y)
+        curves.append(pts)
+    path = lambda pts: " ".join(f"{'M' if i == 0 else 'L'}{X(x):.1f} {Y(y):.1f}" for i, (x, y) in enumerate(pts))
+    env_pts = sorted(env.items())
+    # tangent points: where each curve is the envelope and about to be overtaken
+    marks = []
+    for k in range(sizes - 1):
+        nxt = curves[k + 1]
+        for (x, y) in curves[k]:
+            yn = next((yy for xx, yy in nxt if xx == x), None)
+            if yn is not None and yn < y:
+                marks.append((x, y))
+                break
+    curve_svg = "\n    ".join(f'<path class="{"" if k == sizes - 1 else "thin-solid"}" d="{path(c)}"/>'
+                               for k, c in enumerate(curves))
+    dots = "\n".join(emb(f"{X(x):.1f}", f"{Y(y):.1f}", r=3.6) for x, y in marks)
+    return "\n".join([
+        f'  <g class="ink thin dash">\n    <path d="M{X0} {Y(floor):.1f} H{X1}"/>\n  </g>',
+        f'  <g class="ink">\n    {curve_svg}\n  </g>',
+        f'  <path class="ink pull" d="{path(env_pts)}"/>',
+        dots,
+        arrows(n, f"M{X0} {Y0+4} V{Y1-6}", f"M{X0-4} {Y0} H{X1+8}", cls="ink thin-solid"),
+        label(X0 - 10, Y1 + 4, "ℓ", cls="fig-math sm"),
+        label(X1 + 4, Y0 + 20, "C", cls="fig-label"),
+        label(X1 - 4, Y(floor) - 6, "floor", cls="fig-sc sm", anchor="end"),
+        label(X(1.0) + 6, Y(0.40), "N", cls="fig-label", anchor="start"),
+        
+    ])
+
+
 # ── build ────────────────────────────────────────────────────────────────
 os.makedirs(OUT, exist_ok=True)
 index_path = os.path.join(ROOT, "index.html")
